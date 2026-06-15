@@ -165,7 +165,6 @@ p + p { margin-top: 1rem; }
 .nav__logo img {
   height: 36px;
   width: auto;
-  filter: brightness(1.05);
 }
 
 .nav__links {
@@ -177,10 +176,10 @@ p + p { margin-top: 1rem; }
 }
 
 .nav__links a {
-  color: var(--stone);
+  color: var(--bone);
 }
 
-.nav__links a:hover { color: var(--bone); }
+.nav__links a:hover { color: var(--brass); }
 
 .nav__right {
   display: flex;
@@ -217,6 +216,14 @@ p + p { margin-top: 1rem; }
   right: 1.25rem;
   z-index: 1001;
 }
+
+.lang-fixed .lang-toggle button {
+  color: var(--bone);
+}
+
+.lang-fixed .lang-toggle button.is-active { color: var(--brass); }
+
+.lang-fixed .lang-toggle span { color: var(--bone); opacity: 0.5; }
 
 .nav__cta {
   display: none;
