@@ -1,0 +1,5 @@
+# Language routes — same page, JS detects /en path
+/en    /index.html   200
+/en/   /index.html   200
+/en/bedankt    /bedankt.html   200
+/en/bedankt/   /bedankt.html   200
